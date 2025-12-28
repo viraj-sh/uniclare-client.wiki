@@ -43,7 +43,7 @@ It is designed to work **exclusively with the [uniclare-api](https://github.com/
   * **Result Date**
   * **Status** (e.g., Fail, Promoted)
   * **MC Number**
-* Each result includes a **View** button
+* Each result includes a **View** button it redirects to the detailed result.
 
 ---
 
@@ -103,10 +103,10 @@ For each subject:
 
 Displays full student profile information:
 
-* **Name:** SHIRODKAR VIRAJ VIJAY
-* **Program:** B. Tech. Computer Science and Engineering (Artificial Intelligence and Machine Learning)
-* **Institute:** Ramrao Adik Institute of Technology (RAIT), Navi Mumbai
-* **Registration Number**
+* Name
+* Program
+* Institute
+* Registration Number
 * Father’s Name
 * Mother’s Name
 * Category
@@ -151,7 +151,7 @@ This page is **read-only**.
 
   * Practical Exam Timetable
   * Theory Exam Timetable
-* Timetables are shown semester-wise and subject-wise
+* Current Semester Timetables are shown
 
 ---
 
@@ -165,7 +165,6 @@ This page is **read-only**.
 ## Technical Details
 
 * Communicates exclusively with the **uniclare-api**
-* Default API URL: `http://localhost:8000/api`
 * Session-based authentication (PHP session from upstream)
 * Fully client-side rendered
 * Frontend JS files are structured around API endpoints and features
