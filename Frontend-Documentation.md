@@ -1,5 +1,3 @@
-# Frontend Documentation
-
 ## Overview
 
 This frontend provides a student-facing user interface for:
