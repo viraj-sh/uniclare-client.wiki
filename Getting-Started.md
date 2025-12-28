@@ -8,11 +8,11 @@ This guide explains every available method for installing and running **uniclare
 
 The client can be used in several ways:
 
-1. [**Prebuilt Releases**](#prebuilt-releases) – Easiest option for **Windows**, **Linux**, **macOS**
-2. [**Running From Source**](#running-from-source) – For developers and contributors
-3. [**Build From Source**](#building-from-source) – For users who want to generate their **own distributable build**.
-4. [**Docker Deployment**](#docker-deployment) – Portable, isolated, or production-like environments
-5. [**One-Click Hosting (Render)**](#one-click-deployment-render) – Fast deployment without managing servers
+- [**Prebuilt Releases**](#prebuilt-releases) – Easiest option for **Windows**, **Linux**, **macOS**
+- [**Running From Source**](#running-from-source) – For developers and contributors
+- [**Build From Source**](#building-from-source) – For users who want to generate their **own distributable build**.
+- [**Docker Deployment**](#docker-deployment) – Portable, isolated, or production-like environments
+- [**One-Click Hosting (Render)**](#one-click-deployment-render) – Fast deployment without managing servers
 
 [Releases](https://github.com/viraj-sh/uniclare-client/releases/latest) are be available for **Windows**, **Linux**, and **macOS**.
 
