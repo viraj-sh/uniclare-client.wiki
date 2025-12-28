@@ -167,3 +167,15 @@ This page is **read-only**.
 * Fully client-side rendered
 * Frontend JS files are structured around API endpoints and features
 * Printing and downloading results are handled client-side using fetched result data
+
+---
+
+## Preview
+
+| Detailed Result                                      | Login                                           |
+| :-------------------------------------------- | :-------------------------------------------- |
+| <img src="https://raw.githubusercontent.com/viraj-sh/uniclare-client/refs/heads/main/.github/assets/preview_result_detailed.png" width="400"/> | <img src="https://raw.githubusercontent.com/viraj-sh/uniclare-client/refs/heads/main/.github/assets/preview_login.png" width="400"/> |
+
+| Result List                                    | Profile                                         |
+| :------------------------------------------- | :-------------------------------------------- |
+| <img src="https://raw.githubusercontent.com/viraj-sh/uniclare-client/refs/heads/main/.github/assets/preview_results.png" width="400"/> | <img src="https://raw.githubusercontent.com/viraj-sh/uniclare-client/refs/heads/main/.github/assets/preview_profile.png" width="400"/> |
