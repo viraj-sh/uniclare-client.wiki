@@ -87,7 +87,7 @@ Prebuilt binaries let you run the client instantly without installing compilers,
 
 ---
 
-## Running From Source
+## 2. Running From Source
 
 For developers or contributors who want to modify the client.
 
@@ -108,7 +108,7 @@ python app.py   # use --debug for logs (default: --quiet)
 
 ---
 
-## Building From Source
+## 3. Building From Source
 
 For users who want to generate their **own distributable build** (same as the releases provided).
 
@@ -135,7 +135,7 @@ pyinstaller specs/linux_x86_64.spec # for linux
 
 ---
 
-## Docker Deployment
+## 4. Docker Deployment
 
 Run the client in a consistent environment on any OS.
 <details>
@@ -192,7 +192,7 @@ You can use the `docker-compose.yaml` provided in the repo root.
 
 ---
 
-## One-Click Deployment (Render)
+## 5. One-Click Deployment (Render)
 
 1. Click the **Deploy to Render** button:
 
