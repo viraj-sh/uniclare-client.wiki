@@ -20,7 +20,7 @@ The client can be used in several ways:
 
 ## Prebuilt Releases
 
-Prebuilt binaries let you run the client instantly without installing compilers, runtimes, or dependencies.
+1. Prebuilt binaries let you run the client instantly without installing compilers, runtimes, or dependencies.
 
 [![Windows (.exe)](https://img.shields.io/badge/Windows_\(.exe\)-x64-blue?style=flat-square)](https://github.com/viraj-sh/uniclare-client/releases/download/v1.2.0/uniclare-client-v1.2.0-win-x64.exe)
 [![Linux (.tar.gz)](https://img.shields.io/badge/Linux-x86__64-orange?style=flat-square)](https://github.com/viraj-sh/uniclare-client/releases/download/v1.2.0/uniclare-client-v1.2.0-linux-x86__64)
