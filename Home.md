@@ -1,5 +1,3 @@
-# Uniclare Client Wiki
-
 Welcome to the official wiki for the Uniclare Client (Unofficial) project.
 This wiki provides a complete guide to the Unofficial Uniclare Client — a project designed to reveal full end‑semester marks, detailed result breakdowns, hidden fields, and to offer a more transparent academic dashboard than the official Uniclare or Student Uni Portal. The project includes a frontend, a FastAPI backend, and an MCP server, all aimed at delivering a richer and more open student‑centric experience.
 
