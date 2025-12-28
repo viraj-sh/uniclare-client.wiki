@@ -46,6 +46,6 @@ The client can be run using:
 * Docker image
 * Local development environment
 
-> For detailed setup instructions, refer to the [Getting Started](#) page.
+> For detailed setup instructions, refer to the [Getting Started](https://github.com/viraj-sh/uniclare-client/wiki/Getting-Started) page.
 
 > If you prefer quick instructions, see the project [Installation & Usage](https://github.com/viraj-sh/uniclare-client?tab=readme-ov-file#installation--usage) section in [README](https://github.com/viraj-sh/uniclare-client?tab=readme-ov-file#unofficial-uniclare-client).
