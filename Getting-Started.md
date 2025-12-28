@@ -31,7 +31,7 @@ Prebuilt binaries let you run the client instantly without installing compilers,
 - **Linux (x86_64)** – script
 - **macOS (arm64)** – script
 
-<h3>Instructions per OS</h3>
+<h4>Instructions per OS</h4>
 
 <details>
   <summary><strong>Windows</strong></summary>
