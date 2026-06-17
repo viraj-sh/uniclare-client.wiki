@@ -225,58 +225,70 @@ Response Body
 
 ---
 
-**GET /result/{exam_no}** – Fetch detailed result for a specific exam
+**GET /api/v1/result/{exam_no}** -- Fetch detailed result for a specific exam
 
-Headers
+#### Headers
 
 | Header | Value | Required |
-|--------|-------|----------|
+|---|---|---|
 | Authorization | Bearer {session_id} | Yes |
 
-Path Parameters
+#### Path Parameters
 
 | Param | Type | Required | Description |
-|-------|------|----------|-------------|
+|---|---|---|---|
 | exam_no | string | Yes | Exam number/code |
 
-Query Parameters
+#### Query Parameters
 
 | Param | Type | Required | Description |
-|-------|------|----------|-------------|
+|---|---|---|---|
 | reg_no | string | Yes | Registration number |
 
-Response Body
+#### Response Body
 
 ```json
 {
   "student_details": {
-    "sem": "string",
-    "full_sem": "string",
-    "exam_date": "string",
-    "exam_no": "string"
+    "sem": "string | null",
+    "full_sem": "string | null",
+    "exam_date": "string | null",
+    "exam_no": "string | null"
+  },
+  "result": {
+    "result": "string | null",
+    "cgpa": "string | null",
+    "sgpa": "string | null",
+    "percentage": "string | null"
   },
   "subjects": [
     {
-      "id": "integer",
-      "sub": "string",
-      "exam_type": "string",
-      "ese_marks": "string",
-      "viva_marks": "string",
-      "ia_marks": "string",
-      "total_marks": "string",
-      "credits": "string",
-      "grade_points": "string",
-      "credit_points": "string",
-      "remarks": "string",
-      "grade": "string"
+      "id": "integer | null",
+      "sub": "string | null",
+      "exam_type": "string | null",
+      "ese_marks": "string | null",
+      "viva_marks": "string | null",
+      "ia_marks": "string | null",
+      "total_marks": "string | null",
+      "credits": "string | null",
+      "grade_points": "string | null",
+      "credit_points": "string | null",
+      "remarks": "string | null",
+      "grade": "string | null"
     }
   ]
 }
 ```
 
-**Status Code:** 200
+#### Status Code
 
-**Error Responses:** 502, 504
+- 200
+
+#### Error Responses
+
+- 500
+- 502
+- 504
 
 ---
 
