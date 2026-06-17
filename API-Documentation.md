@@ -5,7 +5,6 @@ The API wraps Uniclare's internal services and exposes a clean, versioned REST i
 ### API Access
 
 **Base Information:**
-- **API Base URL:** `/api/v1`
 - **Authentication:** Bearer token (obtained via login)
 - **Swagger UI / API Docs:** `/docs`
 - **OpenAPI Spec:** `/openapi.json`
@@ -16,7 +15,7 @@ The API wraps Uniclare's internal services and exposes a clean, versioned REST i
 
 #### 0. System
 
-**GET /api/v1/** – Root endpoint with basic API information
+**GET /** – Root endpoint with basic API information
 
 Response Body
 
@@ -28,7 +27,7 @@ Response Body
 }
 ```
 
-**GET /api/v1/health** – Health check endpoint
+**GET /health** – Health check endpoint
 
 Response Body
 
@@ -42,7 +41,7 @@ Response Body
 
 #### 1. Authentication
 
-**POST /api/v1/auth/login** – Authenticate student using phone number and password
+**POST /auth/login** – Authenticate student using phone number and password
 
 Request Parameters
 
@@ -66,7 +65,7 @@ Response Body
 
 ---
 
-**POST /api/v1/auth/logout** – Logout current session
+**POST /auth/logout** – Logout current session
 
 Headers
 
@@ -80,7 +79,7 @@ Headers
 
 ---
 
-**POST /api/v1/auth/send-otp** – Send password reset OTP to registered mobile number
+**POST /auth/send-otp** – Send password reset OTP to registered mobile number
 
 Request Parameters
 
@@ -102,7 +101,7 @@ Response Body
 
 ---
 
-**POST /api/v1/auth/reset-password** – Reset password using OTP
+**POST /auth/reset-password** – Reset password using OTP
 
 Request Parameters
 
@@ -128,7 +127,7 @@ Response Body
 
 #### 2. User Profile
 
-**GET /api/v1/user** – Fetch full student profile
+**GET /user** – Fetch full student profile
 
 Headers
 
@@ -163,7 +162,7 @@ Response Body
 
 ---
 
-**PATCH /api/v1/user/change-password** – Change account password
+**PATCH /user/change-password** – Change account password
 
 Headers
 
@@ -195,7 +194,7 @@ Response Body
 
 #### 3. Results
 
-**GET /api/v1/result** – Fetch summary list of all exam results
+**GET /result** – Fetch summary list of all exam results
 
 Headers
 
@@ -226,7 +225,7 @@ Response Body
 
 ---
 
-**GET /api/v1/result/{exam_no}** – Fetch detailed result for a specific exam
+**GET /result/{exam_no}** – Fetch detailed result for a specific exam
 
 Headers
 
@@ -283,7 +282,7 @@ Response Body
 
 #### 4. Notifications
 
-**GET /api/v1/notification** – Fetch student notifications
+**GET /notification** – Fetch student notifications
 
 Headers
 
